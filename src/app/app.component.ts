@@ -9,4 +9,6 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'pg-angular-app';
+  angularVersion = '19.0.0';
+  pythonVersion = '3.10.12';
 }
